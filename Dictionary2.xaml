@@ -1,0 +1,28 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Style TargetType="Window">
+        <Setter Property="Background" Value="#1A1A2E"/>
+        <!-- Тёмно-синий фон -->
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+    <Style TargetType="Button">
+        <Setter Property="Height" Value="35"/>
+        <Setter Property="Padding" Value="8"/>
+        <Setter Property="Margin" Value="12"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Background" Value="#FF5722"/>
+        <!-- Ярко-оранжевый -->
+        <Setter Property="Foreground" Value="#FFFFFF"/>
+        <!-- Белый текст -->
+    </Style>
+    <Style TargetType="Frame">
+        <Setter Property="Background" Value="#1A1A2E"/>
+    </Style>
+    <Style TargetType="TextBlock">
+        <Setter Property="Foreground" Value="#E0E0E0"/>
+        <!-- Светло-серый текст -->
+        <Setter Property="FontSize" Value="12"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+        <Setter Property="TextAlignment" Value="Center"/>
+    </Style>
+</ResourceDictionary>
